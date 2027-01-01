@@ -21,6 +21,3 @@
 - [ ] Live demo deployed — TODO (see docs/deployment.md)
 - [ ] GitHub uploaded — TODO (push this repository to YOUR_GITHUB_URL)
 - [x] Portfolio page content drafted (docs/portfolio-content.md)
-- [x] Resume entry drafted (docs/resume-entry.md)
-- [x] LinkedIn description drafted (docs/linkedin-post.md)
-- [x] Interview preparation completed (docs/interview-prep.md)
